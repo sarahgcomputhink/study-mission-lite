@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff4e8" />
+    <title>Study Mission Lite</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="planner">
+      <header class="planner__header">
+        <p class="planner__eyebrow">YOUR MISSION CONTROL</p>
+        <h1>Study Mission Lite</h1>
+        <p class="planner__intro">Make a plan. Chase the win. You’ve got this!</p>
+      </header>
+
+      <section class="planner__panel" aria-labelledby="add-task-heading">
+        <h2 id="add-task-heading">Add a task</h2>
+        <form class="task-form" id="taskForm">
+          <div class="task-form__field task-form__field--name">
+            <label for="taskName">Task name</label>
+            <input
+              id="taskName"
+              name="taskName"
+              type="text"
+              placeholder="e.g. Review biology notes"
+              autocomplete="off"
+            />
+          </div>
+          <div class="task-form__field">
+            <label for="dueDate">Due date</label>
+            <input id="dueDate" name="dueDate" type="date" required />
+          </div>
+          <button class="task-form__submit" type="submit">Add</button>
+        </form>
+      </section>
+
+      <section class="tasks" aria-labelledby="tasks-heading">
+        <div class="tasks__header">
+          <h2 id="tasks-heading">Your missions</h2>
+          <p class="tasks__progress" id="taskProgress" aria-live="polite">0 of 0 done</p>
+        </div>
+        <p class="tasks__message" id="statusMessage" role="status" hidden></p>
+        <ul class="task-list" id="taskList" aria-label="Study tasks"></ul>
+        <p class="tasks__empty" id="emptyMessage">No missions yet. Add your first task above.</p>
+      </section>
+    </main>
+  </body>
+</html>
